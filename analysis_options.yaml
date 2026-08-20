@@ -1,0 +1,12 @@
+analyzer:
+  errors:
+    included_file_warning: ignore
+  language:
+    strict-inference: true
+  exclude:
+    - "from claude/**"
+
+linter:
+  rules:
+    - unawaited_futures
+    - prefer_final_locals
