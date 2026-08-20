@@ -5,6 +5,13 @@ analyzer:
     strict-inference: true
   exclude:
     - "from claude/**"
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
 
 linter:
   rules:
